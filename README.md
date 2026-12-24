@@ -3,7 +3,7 @@
 
 # 👋 Hey, I'm Afroz Khan
 
-### 💻 Aspiring Software Developer | Web Developer | AI Enthusiast
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Frontend+Developer;Python+Learner;React.js+Explorer;AI+%26+Automation+Enthusiast;Building+Ideas+Into+Reality" alt="Typing introduction" />
 
